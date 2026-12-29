@@ -45,4 +45,6 @@ These focused corrections and synthetic checks were exercised separately in a Po
 
 ## Scope and attribution
 
-The earlier project instructions refer to a YouTube walkthrough; its specific link was not supplied in this repository. Review the original dataset/tutorial source and its terms before reuse or redistribution. No independent claim of original authorship of the underlying dataset or walkthrough is made.
+This is a learning adaptation of [Amlan Mohanty’s Customer Shopping Trends analytics tutorial](https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI) and its [accompanying walkthrough](https://www.youtube.com/watch?v=5PrZvPeUw60). The CSV here matches the tutorial repository’s CSV blob, and the original SQL and earlier instructions overlap with the tutorial. The synthetic Q6 and Q9 QA checks above are separate educational checks, not the tutorial’s actual-data results or proof of a client outcome.
+
+The upstream project identifies its software and associated documentation as MIT-licensed; its full copyright and permission notice is retained in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The original dataset provenance, downstream reuse rights and any embedded report assets have not been independently established; review their respective terms before reuse or redistribution. No original authorship claim is made for the underlying dataset or walkthrough.
